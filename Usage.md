@@ -1,8 +1,10 @@
 - 使用`UNIWatchMate`进行初始化、扫描、搜索、回连设备
 - 使用`UNIWatchMate.wmApps`进行 应用相关操作,接口层为AbWmApps
+
+# AbWmApps
 ```
   /**
-* 应用模块功能聚合
+  * 应用模块功能聚合
   */
   abstract class AbWmApps {
   /**
@@ -62,6 +64,7 @@
 
 }
 ```
+# AbWmSettings
 - 使用`UNIWatchMate.AbWmSettings`进行 设置相关操作,接口层为AbWmSettings
 ```
 abstract class AbWmSettings {
@@ -116,6 +119,8 @@ abstract class AbWmSettings {
       abstract val settingSleepSettings: AbWmSetting<WmSleepSettings>
       }
 ```
+
+# AbWmSyncs
 - 使用`UNIWatchMate.AbWmSyncs`进行 数据同步相关操作,接口层为AbWmSyncs
 ```
 **
