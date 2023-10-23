@@ -230,7 +230,7 @@ UNIWatchMate.connectScanQr(
                         )
 ```
 
-### 2.2 通过mac地址（搜索后连接及回连）
+### 2.2 搜索后连接及回连
 
 ```
 UNIWatchMate.connect(
