@@ -14,9 +14,9 @@ Sample里面没有展示的功能，都是不可用状态
 ```
 dependencies {
 //Required
-    implementation(name: 'lib-api', ext: 'aar')
-    implementation(name: 'lib-interface', ext: 'aar')
-    implementation(name: 'lib-sj-sdk', ext: 'aar')//
+    implementation(name: 'lib-api-1.0.1', ext: 'aar')
+    implementation(name: 'lib-interface-1.0.1', ext: 'aar')
+    implementation(name: 'lib-sj-sdk-1.0.1', ext: 'aar')//
     implementation(name: 'lib_jni_opencv_1.0.1_202310091127', ext: 'aar')
     
     implementation "androidx.core:core-ktx:$core_ktx_version"
