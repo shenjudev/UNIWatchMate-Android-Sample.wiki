@@ -23,6 +23,7 @@ dependencies {
     implementation "com.google.code.gson:gson:$gson_version"
     implementation "io.reactivex.rxjava3:rxjava:$rx_java_version"
     implementation "io.reactivex.rxjava3:rxandroid:$rx_android_version"
+    implementation "com.polidea.rxandroidble3:rxandroidble:1.17.2"
 
     implementation "androidx.appcompat:appcompat:$appcompat_version"
     implementation "com.google.android.material:material:$material_version"
