@@ -32,3 +32,13 @@ dependencies {
 }
 //Required
 ```
+
+引入的aar库说明
+```
+lib-interface-1.0.1:通用SDK的接口层库，包含所有功能的接口，数据类、自定义错误等
+lib-api-1.0.1: 通用SDK的api层库，实现了lib-interface里的接口以及连接、断开连接、搜索设备等功能，是对外暴露使用的
+lib-sj-sdk-1.0.1: 绅聚手表的sdk，具体的实现了lib-interface接口层对应的各种功能
+lib_jni_opencv_1.0.1_202310091127: 相机控制功能中传输蓝牙图片时使用
+lib_toolkit_v1.0.0-alpha1: Sample里使用的Ui库，非必需
+
+```
