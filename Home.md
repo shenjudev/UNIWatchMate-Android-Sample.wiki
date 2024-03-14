@@ -34,7 +34,7 @@ dependencies {
 ```
 
 Explanation of the imported AAR libraries
-```kotlin
+```gradle
 lib-interface-xxx: The interface layer library of the generic SDK, containing all functions' interfaces, data classes, etc.
 lib-api-xxx: The API layer library of the generic SDK, implementing interfaces in lib-interface as well as functions like connecting, disconnecting, searching for devices, etc., and is exposed for external use.
 lib-sj-sdk-xxx: The SDK for Shenju watches, specifically implementing various functions corresponding to the lib-interface interface layer.
