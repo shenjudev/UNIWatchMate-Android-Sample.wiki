@@ -1,15 +1,15 @@
 # UNIWatchMate
-UNIWatchMate智能手表的接口框架，负责与手表设备通信等功能的封装，向上提供给App操作智能手表的相关接口，向下可以对接其他手表的SDK。
+The interface framework for UNIWatchMate smartwatches, responsible for encapsulating functions such as communication with watch devices. It provides relevant interfaces for App operations on smartwatches upwards, and can interface with other watches' SDK downwards.
 
-# 注意事项
+# Precautions
 
-Sample里面没有展示的功能，都是不可用状态
+Features not shown in the Sample are in an unavailable state.
 
 -------------------------------------------------------------------------------------------------------------------------
 
-# 导入SDK
+# Import SDK
 
-使用sdk必须引入的库
+Libraries that must be included when using the SDK
 
 ```
 dependencies {
@@ -33,12 +33,12 @@ dependencies {
 //Required
 ```
 
-引入的aar库说明
+Explanation of the imported AAR libraries
 ```
-lib-interface-xxx:通用SDK的接口层库，包含所有功能的接口，数据类等
-lib-api-xxx: 通用SDK的api层库，实现了lib-interface里的接口以及连接、断开连接、搜索设备等功能，是对外暴露使用的
-lib-sj-sdk-xxx: 绅聚手表的sdk，具体的实现了lib-interface接口层对应的各种功能
-lib_jni_opencv_1.0.1_202310091127: 相机控制功能中相机预览同步时使用
-lib_toolkit_v1.0.0-alpha1: Sample里使用的Ui库，非必需
+lib-interface-xxx: The interface layer library of the generic SDK, containing all functions' interfaces, data classes, etc.
+lib-api-xxx: The API layer library of the generic SDK, implementing interfaces in lib-interface as well as functions like connecting, disconnecting, searching for devices, etc., and is exposed for external use.
+lib-sj-sdk-xxx: The SDK for Shenju watches, specifically implementing various functions corresponding to the lib-interface interface layer.
+lib_jni_opencv_1.0.1_202310091127: Used for camera control features during camera preview synchronization.
+lib_toolkit_v1.0.0-alpha1: The UI library used in the Sample, not mandatory.
 
 ```
