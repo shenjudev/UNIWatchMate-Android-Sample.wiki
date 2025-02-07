@@ -1,7 +1,9 @@
 # DeviceFragment
 
 ### 获取设备媒体数量，返回为对象：WmDeviceMediaCountInfo（photo_num: Int, video_num: Int, record_num: Int, music_num: Int）
+```kotlin
 UNIWatchMate.getMediaCountInfo()
+```
 
 ### 获取设备磁盘容量，返回为对象：WmDeviceSDInfo（remain_memory: kotlin.Long，total_memory: kotlin.Long）
 UNIWatchMate.getDeviceSDInfo()
